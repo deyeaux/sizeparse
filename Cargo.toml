@@ -1,0 +1,17 @@
+[package]
+name = "sizeparse"
+version = "0.1.0"
+edition = "2021"
+authors = ["Antoine Roux"]
+description = "Parse size literals and convert between byte units."
+license = "MIT"
+
+[lib]
+name = "sizeparse"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sizeparse"
+path = "src/main.rs"
+
+[dependencies]
